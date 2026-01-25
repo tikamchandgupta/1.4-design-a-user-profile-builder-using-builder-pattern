@@ -1,10 +1,10 @@
 package com.epam.campus;
 
 public class User {
-    String name;
-    int age;
-    String address;
-    String contact;
+    private String name;
+    private int age;
+    private String address;
+    private String contact;
     public void setName(String name) {
         this.name = name;
     }

@@ -6,17 +6,21 @@ public class UserBuilder {
         user = new User();
     }
 
-    void addName(String name){
+    UserBuilder addName(String name){
         user.setName(name);
+        return this;
     }
-    void addContact(String contact){
+    UserBuilder addContact(String contact){
         user.setContact(contact);
+        return this;
     }
-    void addAddress(String address){
+    UserBuilder addAddress(String address){
         user.setAddress(address);
+        return this;
     }
-    void addAge(int age){
+    UserBuilder addAge(int age){
         user.setAge(age);
+        return this;
     }
     User build(){
         return user;

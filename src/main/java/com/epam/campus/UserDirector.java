@@ -7,11 +7,6 @@ public class UserDirector {
     }
 
     User construct(String name, int age, String address, String contact){
-        userBuilder.addName(name);
-        userBuilder.addAge(age);
-        userBuilder.addAddress(address);
-        userBuilder.addContact(contact);
-
-        return userBuilder.build();
+        return userBuilder.addName(name).addAge(age).addAddress(address).addContact(contact).build();
     }
 }
